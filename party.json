@@ -1,0 +1,19 @@
+{
+  "id": "/party",
+  "name": "Jampowers Party Games",
+  "short_name": "Party Games",
+  "description": "200+ party minigames for 1–4 players. Same screen or online with a room code.",
+  "start_url": "./party.html?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#120a24",
+  "theme_color": "#120a24",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {"src": "party-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "party-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "party-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "party-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
